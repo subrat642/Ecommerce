@@ -1,0 +1,44 @@
+table {
+  margin: 20px auto;            /* Center the table horizontally */
+  border-collapse: collapse;    /* Remove double borders */
+  width: 80%;                   /* Make table responsive */
+  text-align: left;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #333;                  /* Neutral text color */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+table th, 
+table td {
+  border: 1px solid #ccc;       /* Softer border */
+  padding: 10px 12px;
+}
+
+table th {
+  background-color: #6c5ce7;    /* Violet header */
+  color: #fff;                  /* White text */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f9f9;    /* Zebra striping for readability */
+}
+
+table tr:hover {
+  background-color: #f1f1f1;    /* Highlight row on hover */
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;            /* Keep aspect ratio without stretching */
+  border-radius: 8px;           /* Rounded image corners */
+  margin-left: 30px;
+}
+h1{
+    text-align: center;
+    color:blue;
+    margin-bottom: 40px;
+}

@@ -1,0 +1,50 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav h1 a{
+    color:rgba(117, 32, 145, 0.824);
+    font-size: 35px;
+    text-decoration: none;
+}
+
+.nav ul{
+    display: inline-flex;
+    list-style-type:none;
+    margin-top: 40px;;
+}
+
+.nav li{
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.nav li a{
+    margin-left: 10px;
+    text-decoration: none;
+    font-size: 20px;
+}
+.nav .searchbar {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 400px; 
+    margin-left: 10px;
+}
+.nav .searchbar input {
+    flex: 1; /* Stretches input */
+    height: 40px;
+    border: 1px solid blue;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.nav .searchbar button {
+    height: 40px;
+    border: 1px solid blue;
+    background: blue;
+    color: white;
+    padding: 0 15px;
+    cursor: pointer;
+}

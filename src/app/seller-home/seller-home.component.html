@@ -1,0 +1,31 @@
+<div>
+    <h1>Product List</h1>
+    <p style="color: red; margin-left: 500px;">{{deleteSuccessfulMessage}}</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Color</th>
+                <th>Catagory</th>
+                <th>Description</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody class="table-body">
+            <tr *ngFor="let items of indivisualProducts">
+                <td><img src="{{items.image}}"/></td>
+                <td>{{items.name}}</td>
+                <td>{{items.price}}</td>
+                <td>{{items.color}}</td>
+                <td>{{items.catagory}}</td>
+                <td>{{items.description}}</td>
+                <td>
+                    <fa-icon style="color: brown; margin-left: 20px;" (click)="deleteProduct(items.id)" [icon]="deleteIcon"></fa-icon>
+                    <fa-icon style="color: brown; margin-left: 20px;" (click)="deleteProduct(items.id)" [icon]="editIcon"></fa-icon>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,31 @@
+body{
+    font-family: sans-serif;
+}
+.container{
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.common-form{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+.form-input{
+    display: flex;
+    height: 22px;
+    width: 400px;
+    padding-left: 10px;
+    border:2px solid greenyellow;
+    margin-bottom: 10px;
+}
+.form-button{
+    display: flex;
+    height: 22px;
+    width: 80px;
+    padding-right: 10px;
+    border:2px solid greenyellow;
+    margin-bottom: 10px;
+    margin-left: 335px;
+}

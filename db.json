@@ -1,0 +1,108 @@
+{
+  "Seller": [
+    {
+      "name": "Subrat",
+      "email": "sub@gmail.com",
+      "password": "abc@123",
+      "id": 1
+    },
+    {
+      "name": "Krishna",
+      "email": "krish@gmail.com",
+      "password": "abc@123",
+      "id": 2
+    },
+    {
+      "name": "Radha",
+      "password": "abc@123",
+      "email": "radha@gmail.com",
+      "id": 3
+    },
+    {
+      "name": "Ram",
+      "password": "abc@123",
+      "email": "ram@gmail.com",
+      "id": 4
+    },
+    {
+      "name": "Sita",
+      "password": "abc@123",
+      "email": "sita@gmail.com",
+      "id": 5
+    }
+  ],
+  "products": [
+    {
+      "name": "TV",
+      "price": "10000",
+      "color": "Black",
+      "catagory": "TV",
+      "description": "This is a good TV",
+      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6525/6525491_sd.jpg",
+      "id": 1
+    },
+    {
+      "name": "Iphone",
+      "price": "2000",
+      "color": "Golden",
+      "catagory": "Mobile",
+      "description": "This is a good Phone",
+      "image": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15.png",
+      "id": 2
+    },
+    {
+      "name": "TV",
+      "price": "10000",
+      "color": "Black",
+      "catagory": "TV",
+      "description": "This is a good TV",
+      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6525/6525491_sd.jpg",
+      "id": 1
+    },
+    {
+      "name": "Iphone",
+      "price": "2000",
+      "color": "Golden",
+      "catagory": "Mobile",
+      "description": "This is a good Phone",
+      "image": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15.png",
+      "id": 2
+    },
+    {
+      "name": "TV",
+      "price": "10000",
+      "color": "Black",
+      "catagory": "TV",
+      "description": "This is a good TV",
+      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6525/6525491_sd.jpg",
+      "id": 1
+    },
+    {
+      "name": "Iphone",
+      "price": "2000",
+      "color": "Golden",
+      "catagory": "Mobile",
+      "description": "This is a good Phone",
+      "image": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15.png",
+      "id": 2
+    },
+    {
+      "name": "TV",
+      "price": "10000",
+      "color": "Black",
+      "catagory": "TV",
+      "description": "This is a good TV",
+      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6525/6525491_sd.jpg",
+      "id": 1
+    },
+    {
+      "name": "Iphone",
+      "price": "2000",
+      "color": "Golden",
+      "catagory": "Mobile",
+      "description": "This is a good Phone",
+      "image": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15.png",
+      "id": 2
+    }
+  ]
+}
