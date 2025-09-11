@@ -1,0 +1,28 @@
+<div class="signup">
+    <div *ngIf="!showLogin">
+        <h1>User SignUp</h1>
+        <form #signupForm="ngForm" class="common-form" (ngSubmit)="userSignUp(signupForm.value)">
+            <p class="invalid-input"><span *ngIf="name.invalid && name.touched">Please Enter valid name </span></p>
+            <input #name = "ngModel" required class="form-input" type="text" name="name" placeholder="Enter Name" ngModel >
+            <p class="invalid-input"><span *ngIf="email.invalid && email.touched">Please Enter valid email </span></p>
+            <input #email="ngModel" required email class="form-input" type="text" name="email" placeholder="Enter Email" ngModel>
+            <p class="invalid-input"><span *ngIf="password.invalid && password.touched">Please Enter valid password </span></p>
+            <input #password="ngModel" required minlength="5" class="form-input" type="password" name="password" placeholder="Enter Password" ngModel>
+            <button [disabled]="signupForm.invalid" class="form-button">Signup</button>
+            <p>Already have Account? <a (click)="openLogin()">Click Here to login</a></p>
+        </form>
+    </div>
+
+    <div *ngIf="showLogin">
+        <h1>User Login</h1>
+        <p style="color:red">{{inValidDetailsCheck}}</p>
+        <form #loginForm="ngForm" class="common-form" (ngSubmit)="userLogin(loginForm.value)">
+            <p class="invalid-input"><span *ngIf="email.invalid && email.touched">Please Enter valid email </span></p>
+            <input #email="ngModel" required email class="form-input" type="text" name="email" placeholder="Enter Email" ngModel>
+            <p class="invalid-input"><span *ngIf="password.invalid && password.touched">Please Enter valid password </span></p>
+            <input #password="ngModel" required minlength="5" class="form-input" type="password" name="password" placeholder="Enter Password" ngModel>
+            <button [disabled]="loginForm.invalid" class="form-button">Login</button>
+            <p>Don't have Account? <a (click)="openSignup()">Click Here to Signup</a></p>
+        </form>
+    </div>
+</div>

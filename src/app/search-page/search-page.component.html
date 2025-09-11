@@ -1,0 +1,11 @@
+<div class="row search-item" *ngFor="let items of displayItems">
+    <div class="col-sm-3">
+        <a routerLink="/details/{{items.id}}"><img src="{{items.image}}"></a>
+    </div>
+    <div class="col-sm-8 details">
+        <a routerLink="/details/{{items.id}}"><h6><b>{{items.name}}</b></h6></a>
+        <p><b>Price: {{items.price}}</b></p>
+        <p><span>Color: {{items.color}}</span><span>Catagory: {{items.catagory}}</span></p>
+        <p>{{items.description}}</p>
+    </div>
+</div>

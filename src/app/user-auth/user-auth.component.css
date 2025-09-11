@@ -1,0 +1,22 @@
+.signup{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 40px;
+    color: blue;
+    cursor: pointer;
+}
+.login{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 40px;
+    color: blue;
+    cursor: pointer;
+}
+.form-input {
+  height: 32px;
+  padding: 5px 10px;
+  border: 2px solid greenyellow;
+  margin-bottom: 10px;
+  width:100%;;
+  box-sizing: border-box;
+}

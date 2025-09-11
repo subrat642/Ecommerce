@@ -1,0 +1,28 @@
+.search-item{
+    width: 800px;
+    margin: 25px auto;
+    border-top: 1px solid #dddd;
+    padding-top:15px;
+}
+.search-item img{
+    width: 100%;
+    object-fit: contain;
+    height:150px;
+}
+.search-item h6{
+    margin-top: 20px;
+    color:blue;
+    font-size: 20px;
+}
+.search-item a{
+    text-decoration: none;
+}
+.search-item p{
+    margin-bottom: 5px;
+}
+.search-item span{
+    margin-right: 10px;
+}
+.details{
+    margin-left: 25px;
+}

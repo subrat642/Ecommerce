@@ -1,1 +1,42 @@
-<p>home works!</p>
+<ngb-carousel *ngIf="popularProducts" [interval]="2000">
+    <ng-template *ngFor="let items of popularProducts" ngbSlide>
+        <div class="picsum-img-wrapper">
+            <!-- It will take you to the product details page  -->
+            <a routerLink="/details/{{items.id}}">
+                <img class="home-image" src="{{items.image}}" alt="Random first slide" />
+            </a>
+        </div>
+        <div class="desc">
+            <h3>{{items.description}}</h3>
+        </div>
+    </ng-template>
+</ngb-carousel>
+
+<!-- After homepage carousel this will be shown-->
+<div class="product-list" *ngIf="trendyProducts">
+    <h1 style="color: blue;"> Trending products</h1>
+    <!-- row,col-sm-3 these are bootstrap classes. there are 12 col-sm classes -->
+    <!-- col-sm-3 take 25% of the screen so 4 products will be shown at a time -->
+    <div class="row">
+        <div class="col-sm-3" *ngFor="let trend of trendyProducts">
+            <div class="ind-product">
+                <div class="product-item">
+                    <img src="{{trend.image}}">
+                </div>
+                <div class="product-details">
+                    <h6 class="name-head">{{trend.name}}</h6>
+                    <div class="product-price">
+                        <h6>{{trend.color}}</h6>
+                    </div>
+                    <div class="product-color">
+                        <h6>{{trend.price}}</h6>
+                    </div>
+                </div>
+                <div class="product-footer">
+                    <a routerLink="/details/{{trend.id}}">View Details</a>
+                    <a href="">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

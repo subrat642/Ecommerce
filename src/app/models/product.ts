@@ -4,6 +4,7 @@ export class Product {
     color!:string;
     catagory!:string;
     description!:string;
+    quantity!: number | undefined;
     image!:string;
     id!:number;
 }

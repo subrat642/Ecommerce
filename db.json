@@ -1,5 +1,5 @@
 {
-  "Seller": [
+  "seller": [
     {
       "name": "Subrat",
       "email": "sub@gmail.com",
@@ -33,75 +33,127 @@
   ],
   "products": [
     {
-      "name": "TV",
-      "price": "10000",
-      "color": "Black",
-      "catagory": "TV",
-      "description": "This is a good TV",
-      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6525/6525491_sd.jpg",
+      "name": "King Fisher",
+      "price": "180",
+      "color": "Green",
+      "catagory": "Beer",
+      "description": "Garmi ki MKC",
+      "image": "https://winepalacegoa.com/wp-content/uploads/2023/06/1214334.webp",
       "id": 1
     },
     {
-      "name": "Iphone",
-      "price": "2000",
-      "color": "Golden",
-      "catagory": "Mobile",
-      "description": "This is a good Phone",
-      "image": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15.png",
+      "name": "Jacobs",
+      "price": "2500",
+      "color": "Purple",
+      "catagory": "Wine",
+      "description": "Party Time",
+      "image": "https://m.media-amazon.com/images/I/41+YJxHsk0L.jpg",
       "id": 2
     },
     {
-      "name": "TV",
-      "price": "10000",
+      "name": "JD",
+      "price": "5000",
+      "color": "Yellow",
+      "catagory": "Whiskey ",
+      "description": "Dar ki MKC",
+      "image": "https://images-cdn.ubuy.co.in/67ecd0df2de71b5c4201e3cc-jack-daniels-old-no-7-tennessee.jpg",
+      "id": 3
+    },
+    {
+      "name": "Red Label",
+      "price": "9000",
+      "color": "Yellow",
+      "catagory": "Scotch",
+      "description": "Do Bond Jindegi Keliye",
+      "image": "https://www.liquorprice.info/wp-content/uploads/2020/05/JOHNNIE-WALKER-RED-LABEL-BLENDED-SCOTCH-WHISKY.jpg",
+      "id": 4
+    },
+    {
+      "name": "Bacardi",
+      "price": "180",
+      "color": "Red",
+      "catagory": "Breezer",
+      "description": "Ladki wali Daru",
+      "image": "https://i0.wp.com/liquorsquare.store/wp-content/uploads/2024/07/Bacardi-Breezer-Zingy-Lime-Flavoured-Alcoholic-Drink-275ml-1.jpg?fit=800%2C800&ssl=1",
+      "id": 5
+    },
+    {
+      "name": "Old Monk",
+      "price": "850",
       "color": "Black",
-      "catagory": "TV",
-      "description": "This is a good TV",
-      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6525/6525491_sd.jpg",
+      "catagory": "Rum",
+      "description": "Sardi ki MKC",
+      "image": "https://i.pinimg.com/736x/a6/20/35/a620358c63142672fb782d73f19d7c2b.jpg",
+      "id": 6
+    }
+  ],
+  "users": [
+    {
+      "name": "Subrat",
+      "password": "abc@123",
+      "email": "subrat@user.com",
       "id": 1
     },
     {
-      "name": "Iphone",
-      "price": "2000",
-      "color": "Golden",
-      "catagory": "Mobile",
-      "description": "This is a good Phone",
-      "image": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15.png",
+      "name": "Krish",
+      "password": "abc@123",
+      "email": "krish@user.com",
       "id": 2
     },
     {
-      "name": "TV",
-      "price": "10000",
-      "color": "Black",
-      "catagory": "TV",
-      "description": "This is a good TV",
-      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6525/6525491_sd.jpg",
+      "name": "ram",
+      "password": "abc@123",
+      "email": "ram@gmail.com",
+      "id": 3
+    },
+    {
+      "name": "Hari",
+      "password": "abc@123",
+      "email": "hari@user.com",
+      "id": 4
+    },
+    {
+      "name": "jhhvjhvd",
+      "password": "hhjvedhvb",
+      "email": "hgvuvvvv@uvbce",
+      "id": 5
+    },
+    {
+      "name": "Radha",
+      "password": "abc@123",
+      "email": "radha@user.com",
+      "id": 6
+    },
+    {
+      "name": "Ram",
+      "password": "abc@123",
+      "email": "ram@user.com",
+      "id": 7
+    }
+  ],
+  "cart": [
+    {
+      "name": "King Fisher",
+      "price": "180",
+      "color": "Green",
+      "catagory": "Beer",
+      "description": "Garmi ki MKC",
+      "image": "https://winepalacegoa.com/wp-content/uploads/2023/06/1214334.webp",
+      "quantity": 3,
+      "userId": null,
+      "productId": 1,
       "id": 1
     },
     {
-      "name": "Iphone",
-      "price": "2000",
-      "color": "Golden",
-      "catagory": "Mobile",
-      "description": "This is a good Phone",
-      "image": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15.png",
-      "id": 2
-    },
-    {
-      "name": "TV",
-      "price": "10000",
-      "color": "Black",
-      "catagory": "TV",
-      "description": "This is a good TV",
-      "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6525/6525491_sd.jpg",
-      "id": 1
-    },
-    {
-      "name": "Iphone",
-      "price": "2000",
-      "color": "Golden",
-      "catagory": "Mobile",
-      "description": "This is a good Phone",
-      "image": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15.png",
+      "name": "Jacobs",
+      "price": "2500",
+      "color": "Purple",
+      "catagory": "Wine",
+      "description": "Party Time",
+      "image": "https://m.media-amazon.com/images/I/41+YJxHsk0L.jpg",
+      "quantity": 4,
+      "userId": null,
+      "productId": 2,
       "id": 2
     }
   ]

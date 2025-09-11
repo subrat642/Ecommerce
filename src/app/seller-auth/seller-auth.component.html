@@ -7,7 +7,7 @@
             <input class="form-input" type="password" name="password" placeholder="Enter Password" ngModel>
             <input class="form-input" type="text" name="email" placeholder="Enter Email" ngModel>
             <button class="form-button">Signup</button>
-            <a (click)="openLogin()">Already have Account? Click Here to login</a>
+            <p>Already have Account? <a (click)="openLogin()">Click Here to login</a></p>
         </form>
     </div>
     <!-- login Form -->
@@ -18,7 +18,7 @@
             <input class="form-input" type ="text" name="email" placeholder="Enter Email" ngModel>
             <input class="form-input" type ="password" name="password" placeholder="Enter Password" ngModel>
             <button class="form-button">Login</button>
-            <a (click)="openSignup()">Don't have Account? Click Here to login</a>
+            <p>Don't have Account? <a (click)="openSignup()">Click Here to SignUp</a></p>
         </form>
     </div>
 </div>

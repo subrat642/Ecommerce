@@ -23,7 +23,8 @@
                 <td>{{items.description}}</td>
                 <td>
                     <fa-icon style="color: brown; margin-left: 20px;" (click)="deleteProduct(items.id)" [icon]="deleteIcon"></fa-icon>
-                    <fa-icon style="color: brown; margin-left: 20px;" (click)="deleteProduct(items.id)" [icon]="editIcon"></fa-icon>
+                    <!-- Relative path route(/) used. As the ropute will go from current path SellerHome->SellerUpdate -->
+                    <fa-icon style="color: brown; margin-left: 20px;" routerLink="/seller-update-product/{{items.id}}" [icon]="editIcon"></fa-icon> 
                 </td>
             </tr>
         </tbody>
